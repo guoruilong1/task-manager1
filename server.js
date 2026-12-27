@@ -7,8 +7,8 @@ const { createClient } = require('@supabase/supabase-js');
 // 方式一（本地运行推荐）：设置环境变量 SUPABASE_URL / SUPABASE_ANON_KEY
 // 方式二（课堂简单做法）：直接把下面两行的占位内容换成你自己的
 //   Supabase 控制台 -> Project Settings -> API 里复制 Project URL 和 anon public key
-const SUPABASE_URL = process.env.SUPABASE_URL || '请替换成你的SUPABASE_URL';
-const SUPABASE_ANON_KEY = process.env.SUPABASE_ANON_KEY || '请替换成你的SUPABASE_ANON_KEY';
+const SUPABASE_URL = process.env.SUPABASE_URL || 'https://dkonwtysbghqiikanhkb.supabase.co';
+const SUPABASE_ANON_KEY = process.env.SUPABASE_ANON_KEY || 'sb_publishable_LocxviI6cmU-NEuPBFF-4w_4-gU1XMx';
 // ==========================================
 
 const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
